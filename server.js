@@ -90,5 +90,5 @@ app.delete('/api/volunteers/:id', (req, res) => {
 
 const PORT = 3000;
 app.listen(PORT, () => {
-  console.log(`SUCCESS! SPYA CRUD app running at http://localhost:${PORT}/mySports.html`);
+  console.log(`SUCCESS! SPYA site running at http://localhost:${PORT}`);
 });
