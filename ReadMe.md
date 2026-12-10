@@ -20,6 +20,7 @@ This repository contains a modern, responsive web application prototype for the 
 * **Sports Programs (`sports.html`):** Detailed breakdown of seasonal programs (Baseball/Softball, Basketball, Football/Flag, Soccer, Cheerleading, Field Hockey, Lacrosse).
 * **Events & Schedules (`events.html`):** Calendar/list layout for upcoming sports registration deadlines and community events.
 * **Contact (`contact.html`):** Outreach form and general association contact information.
+* **Volunteer (`mySports.html`):** Users can fill out a contact information form and select volunteering roles. Only created for the purposes of class demo locally. DOES NOT work on deployed link. 
 
 ---
 
@@ -39,8 +40,6 @@ This repository contains a modern, responsive web application prototype for the 
 Open the project folder in Visual Studio Code.
 Install the Live Server extension (if not already installed).
 Right-click index.html and select "Open with Live Server".
-
-Also, viewable at this link:  https://shajninh.github.io/spya-final-project/ 
 
 Also, viewable at this link: https://shajninh.github.io/spya-final-project/
 
